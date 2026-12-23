@@ -1,4 +1,4 @@
-from app import hello, add
+from app import hello, add, multiply
 
 
 def test_hello():
@@ -11,3 +11,7 @@ def test_add():
 
 def test_add_negative_numbers():
     assert add(-5, -5) == -10
+
+
+def test_multiply():
+    assert multiply(5, 10) == 50
