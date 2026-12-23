@@ -15,3 +15,6 @@ def test_add_negative_numbers():
 
 def test_multiply():
     assert multiply(5, 10) == 50
+
+def test_subtract():
+    assert subtract(10, 5) == 5
